@@ -61,6 +61,8 @@ Transposable elements (TEs) are repetitive DNA sequences that comprise significa
 
 🧬 Databases containing TE sequences, annotations, and classifications.
 
+- [DFAM](https://www.dfam.org/about): Open database of Repetitive DNA families organized around multiple sequence alignments of TE families. [This](https://www.youtube.com/watch?v=D1yxNDCeJgs) is a DFAM demo by Jessica Storer. 
+
 ### Classification Systems and Nomenclature
 
 📋 Organizing and naming transposable elements across different communities.
