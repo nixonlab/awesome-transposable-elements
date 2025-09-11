@@ -170,6 +170,9 @@ Tools for analyzing histone marks at TE loci from ChIP-seq data.
 - 💬 [BioStars TE Tag](https://www.biostars.org/tag/transposons/) - Q&A for TE analysis
 - 💬 [Transposons Worldwide Slack Channel](https://transposonsworldwide.slack.com) - Active research community
 
+### TE labs
+- [Transposable elements labs](https://mobilednajournal.biomedcentral.com/labs): a list of labs studying TEs by the Mobile DNA journal
+
 ### Conferences
 - 🎤 [International Conference on Transposable Elements](link needed) - e.g. Biennial conference
 - 🎤 [Mobile DNA Conference](link needed) - e.g. Regional meetings
