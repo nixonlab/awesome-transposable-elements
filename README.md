@@ -160,6 +160,8 @@ Tools for analyzing histone marks at TE loci from ChIP-seq data.
 
 👀 Software interfaces for expert review and refinement of automated TE predictions.
 
+- [TEagle](https://github.com/tunabirgun/TEagle): Native Windows application for single-sequence TE evaluation, combining structural and protein-domain evidence with Wicker classification, optional Dfam matching, PCR target planning, and provenance-tracked exports.
+
 ### Validation Datasets
 
 📁 Benchmark datasets, simulated data, and gold standards for testing and comparing TE detection methods.
